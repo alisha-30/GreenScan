@@ -1,5 +1,8 @@
 # GreenScan - Food Expiry Tracker 🍃
 
+## 🚀 Live Demo
+🔗 **Live Project Link: (https://alisha-30.github.io/GreenScan/)**
+
 GreenScan is a smart, fully responsive, and dynamic web application designed to help users track their kitchen or pantry inventory, monitor expiry dates, and drastically reduce food waste. Built entirely with clean frontend development practices, it leverages persistent browser storage to create a seamless app-like experience.
 
 ---
