@@ -1,0 +1,11 @@
+/* Tailwind Custom Configuration Extensions */
+:root {
+    --primary: #10B981;
+    --secondary: #059669;
+    --accent: #ECFDF5;
+    --warning: #F59E0B;
+    --danger: #EF4444;
+}
+
+/* Custom Tailwind configurations can also be handled natively via inline classes, 
+   but we're providing this space if you want to write plain CSS utilities later. */
